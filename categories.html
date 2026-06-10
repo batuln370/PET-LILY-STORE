@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images-petlily/logo.png">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style-index.css">
+    <title>PetLily | categories Cats</title>
+</head>
+
+<body class="pege-cats-categ">
+
+    <!------------------------------------------- START HEADER ---------------------------------->
+
+
+
+
+
+
+    <header class="Header-pet">
+        <div class="container px-3 px-lg-4">
+
+            <!-- ====== ديسكتوب: الصف الأول - لوغو + بحث + أيقونات ====== -->
+            <div class="desktop-header-top d-flex align-items-center header-top">
+
+                <!-- اللوغو -->
+                <div class="header-logo">
+                    <a href="#">
+                        <img src="images-petlily/logo.png" alt="PetLily Logo" class="img-fuild">
+                    </a>
+                </div>
+
+                <!-- حقل البحث -->
+                <div class="header-search">
+                    <div class="search-wrapper">
+                        <select class="search-category">
+                            <option>جميع الأقسام</option>
+                            <option>قطط</option>
+                            <option>كلاب</option>
+                            <option>طيور</option>
+                            <option>أسماك</option>
+                        </select>
+                        <input type="text" class="search-input" placeholder="البحث عن منتجات...">
+                        <button class="search-btn">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- الأيقونات: مفضلة + سلة + حساب -->
+                <div class="header-icons ms-auto d-flex align-items-center">
+
+                    <!-- المفضلة -->
+                    <a href="#" class="header-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight">
+                        <i class="fa-regular fa-heart"></i>
+                        <span>المفضلة</span>
+                    </a>
+
+                    <!-- السلة -->
+                    <a type="button" class="header-icon-btn" data-bs-toggle="offcanvas"
+                        data-bs-target="#staticBackdrop">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <span>السلة</span>
+                        <span class="cart-badge bg-danger">3</span>
+                    </a>
+
+                    <!-- الحساب -->
+                    <a href="#" class="header-icon-btn" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">
+                        <i class="fa-regular fa-user"></i>
+                        <span>الحساب</span>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- ====== ديسكتوب: الصف الثاني - روابط التنقل ====== -->
+            <div class="desktop-header-nav header-nav">
+                <nav class="navbar navbar-expand">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">الصفحة الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#most-requested">ألأكيثر طلباًُ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#tips">نصائح</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="categories.html">قطط</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">كلاب</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">طيور</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">أسماك</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- ====== موبايل: صف واحد ====== -->
+            <!-- ترتيب: لوغو (يمين) | أيقونات (نص) | hamburger (يسار) -->
+            <div class="mobile-header">
+
+                <!-- اللوغو أقصى اليمين -->
+                <div class="mobile-logo">
+                    <a href="#">
+                        <img src="images-petlily/logo.png" alt="PetLily Logo">
+                    </a>
+                </div>
+
+                <!-- الأيقونات بالنص -->
+                <div class="mobile-icons-group">
+
+                    <button class="mobile-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <button class="mobile-icon-btn" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <span class="mobile-cart-badge bg-danger">3</span>
+                    </button>
+
+                    <button class="mobile-icon-btn" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">
+                        <i class="fa-regular fa-user"></i>
+                    </button>
+
+                </div>
+
+                <!-- hamburger أقصى اليسار -->
+                <button class="mobile-icon-btn mobile-hamburger" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileMenuOffcanvas">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!------------------------------------------- END HEADER ---------------------------------->
+
+
+
+
+    <!------------------------------------------- START HEADER CATEGORIES PAGE ---------------------------------->
+
+    <section class="header-pages">
+        <div class="container">
+
+            <div class="row row-cols-1 row-cols-md-2 d-flex justify-content-center align-items-center g-3">
+                <div class="col">
+                    <div class="header-title-page">
+                        <h1>منتجات القطط</h1>
+                        <p>اكتشف أكثر من 500 منتج لحيوانك الأليف</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="img-header-page d-flex justify-content-center align-items-end">
+                        <img src="images-petlily/header-cats-page.jpeg" alt="header cats">
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <!------------------------------------------- END HEADER CATEGORIES PAGE ---------------------------------->
+
+
+
+
+
+
+
+    <!------------------------------------------- START RATINGS CATEGORIES PAGE ---------------------------------->
+
+
+    <section class="ratings">
+        <div class="container">
+
+            <h1 class="title-section mb-5">
+                تصنيفات الاكثر
+                <span class="title-span"> زيارة</span>
+            </h1>
+
+            <div
+                class="row row-cols-2 row-cols-md-3 row-cols-lg-4 d-flex justify-content-center align-items-center g-2">
+
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="img-rating">
+                            <img src="images-petlily/wetFood-cat1.png" class="card-img-top" alt="rating food">
+                        </div>
+
+                        <div class="card-body mt-2">
+                            <h3>طعام رطب</h3>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="img-rating">
+                            <img src="images-petlily/daytFood-cat1.png" class="card-img-top" alt="rating food">
+                        </div>
+
+                        <div class="card-body mt-2">
+                            <h3>طعام جاف</h3>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="img-rating">
+                            <img src="images-petlily/Games-cat1.png" class="card-img-top" alt="rating food">
+                        </div>
+
+                        <div class="card-body mt-2">
+                            <h3>ألعاب</h3>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="img-rating">
+                            <img src="images-petlily/care-cat1.png" class="card-img-top" alt="rating food">
+                        </div>
+
+                        <div class="card-body mt-2">
+                            <h3>عناية</h3>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <!------------------------------------------- END RATINGS CATEGORIES PAGE ---------------------------------->
+
+
+
+
+
+
+
+    <!------------------------------------------------- START SECTION CATEGORIES  --------------------------------------------- -->
+
+    <section class="categories pege-categories">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-3 d-none d-md-block">
+                    <div class="categories-sidebar sticky-lg-top">
+
+                        <div class="serch-rating">
+                            <input type="search" name="" id="" placeholder="ابحث عن منتجك المفضل">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+
+                        <div class="check-rating">
+
+                            <div class="title-class">
+                                <i class="fa-brands fa-microsoft"></i>
+                                <h3> التصنيفات</h3>
+                            </div>
+
+                            <input type="checkbox" class="btn-check" id="filter-all" autocomplete="off" checked>
+                            <label class="btn btn-style" for="filter-all">الكل</label>
+
+                            <input type="checkbox" class="btn-check" id="filter-games" autocomplete="off">
+                            <label class="btn btn-style" for="filter-games">ألعاب تفاعلية</label>
+
+                            <input type="checkbox" class="btn-check" id="filter-food" autocomplete="off">
+                            <label class="btn btn-style" for="filter-food">طعام ومكافأة</label>
+
+                            <input type="checkbox" class="btn-check" id="filter-health" autocomplete="off">
+                            <label class="btn btn-style" for="filter-health">الصحة والنظافة</label>
+
+                            <input type="checkbox" class="btn-check" id="filter-furniture" autocomplete="off">
+                            <label class="btn btn-style" for="filter-furniture">أثاث القطط</label>
+
+                            <input type="checkbox" class="btn-check" id="filter-sand" autocomplete="off">
+                            <label class="btn btn-style" for="filter-sand">الرمل ومستلزماته</label>
+                        </div>
+
+                        <div class="money-rating mt-4">
+                            <div class="title-class">
+                                <i class="fa-solid fa-money-bills"></i>
+                                <h3> نطاق السعر</h3>
+                            </div>
+
+                            <!-- أضف oninput مباشرة على الـ range -->
+                            <input type="range" class="form-range" min="0" max="100" value="10" id="range4"
+                                oninput="rangeValueMin.value=this.value">
+
+                            <div class="card-range d-flex justify-content-center align-items-center mt-2">
+
+                                <div class="card">
+                                    <p>من</p>
+                                    <div class="card-text">
+                                        <!-- غيّر الـ id وحذفت for -->
+                                        <output id="rangeValueMin">10</output>
+                                        ل.س
+                                    </div>
+                                </div>
+
+                                <div class="card">
+                                    <p>إلى</p>
+                                    <div class="card-text">
+                                        <output id="rangeValueMax">100</output>
+                                        ل.س
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="assesss-rating mt-4">
+
+                            <div class="title-class">
+                                <i class="fa-regular fa-star"></i>
+                                <h3>التقييم</h3>
+                            </div>
+
+
+                            <div class="form-check mt-3">
+                                <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                <label class="form-check-label" for="checkDefault">
+                                    <span class="stars-5">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                    </span>
+
+                                    <p>4 أو أكثر</p>
+
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+                                <label class="form-check-label" for="checkChecked">
+                                    <span class="stars-5">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                    </span>
+
+                                    <p>3 أو أكثر</p>
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <div class="btnDelete-rating">
+                            <button class="btn">
+                                <i class="fa-solid fa-arrow-rotate-left"></i>
+                                مسح كافة التصنفات
+                            </button>
+
+                            <button class="btn filter-apply-btn w-100 mt-3 text-black">
+                                <i class="fa-solid fa-check ms-2"></i>
+                                عرض النتائج
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-9 col-12">
+                    <button class="btn-filter btn d-md-none" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasFilter">
+                        <i class="fa-solid fa-filter"></i>
+                    </button>
+                    <div class="row row-cols-2 row-cols-md-3 d-flex justify-content-center g-3">
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/prod1.svg" class="card-img-top" alt="food dogs">
+                                </div>
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+                                <p class="fov-title">الأكثر بيعاً</p>
+                                <div class="card-body card-info">
+                                    <span class="card-title">Brit Care</span>
+                                    <p class="card-desc">طعام جاف بالسمك والدجاج، يعتني بصحة فراء قطتك ويمنحه لمعاناً
+                                        يومياً.</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/prod2.svg" class="card-img-top" alt="play fish">
+                                </div>
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body card-info">
+                                    <span class="card-title">وعاء الطعام المزدوج</span>
+                                    <p class="card-desc">وعاء مزدوج لطيف بتصميم أذني قطة، مثالي لتقديم الطعام والماء
+                                        معاً.</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/prod3.svg" class="card-img-top" alt="acciss bird">
+                                </div>
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body card-info">
+                                    <span class="card-title">Paw Balm</span>
+                                    <p class="card-desc">مرطب طبيعي مهدئ، يحمي ويغذي أنف وكفوف قطتك من والتشققات.</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/prod4.svg" class="card-img-top" alt="food fish">
+                                </div>
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body card-info">
+                                    <span class="card-title">Catnip</span>
+                                    <p class="card-desc">لعبة نعناع بري قابلة للأكل، تحفز نشاط قطتك وتدعم صحتها الهضمية.
+                                    </p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/food-cat.jpg" class="card-img-top" alt="food cat">
+                                </div>
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body card-info">
+                                    <span class="card-title">طعام قطط</span>
+                                    <p class="card-desc">مكافآت سائلة قابلة للعق بنكهة السلمون، لذيذة ومثالية لتدليل
+                                        قطتك.</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/prod6.svg" class="card-img-top" alt="acciss dog">
+                                </div>
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body card-info">
+                                    <span class="card-title">Litter Box</span>
+                                    <p class="card-desc">صندوق فضلات بتصميم مفتوح وحواف مرتفعة، مرفق بمجرفة لسهولة
+                                        التنظيف اليومي.</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/prod7.svg" class="card-img-top" alt="play dog">
+                                </div>
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body card-info">
+                                    <span class="card-title">خداشة القطط</span>
+                                    <p class="card-desc">خداشة بتصميم إبريق شاي لطيف، توفر مساحة ممتعة للعب والاسترخاء
+                                        لقطتك.</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/play-cat.svg" class="card-img-top" alt="play cat">
+                                </div>
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body card-info">
+                                    <span class="card-title">ألعاب قطط</span>
+                                    <p class="card-desc">مجموعة ألعاب على شكل فئران قماشية ملونة، تثير غريزة الصيد لدى
+                                        قطتك.</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col card-prod">
+                            <div class="card h-100">
+                                <div class="img-product">
+                                    <img src="images-petlily/prod9.svg" class="card-img-top" alt="play cat">
+                                </div>
+
+                                <div class="quick-icon">
+                                    <a href=""><i class="fa-solid fa-heart heart-icon"></i></a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#quick-product">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </a>
+                                </div>
+
+                                <div class="card-body card-info">
+                                    <span class="card-title">Pacagen</span>
+                                    <p class="card-desc">مسحوق طعام بنكهة الدجاج يقلل مسببات الحساسية لتنفس مريح حول
+                                        قطتك.</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+
+                                    <div class="price">
+                                        <span class="current-price">السعر 170ل.س</span>
+                                        <span class="last-pirce">320ل.س</span>
+
+                                    </div>
+
+                                    <div class="div-pay">
+                                        
+
+                                        <a href="#" class="btn btn-hover-back" 
+                                        onclick="alert('تم إضافة المنتج لسلة بنجاح')">اشتري الأن</a>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <nav class="move-btn-products" aria-label="Page navigation example">
+                        <ul class="pagination d-flex justify-content-center align-items-center mt-4">
+                            <li class="page-item"><a class="page-link" href="#">السابق</a></li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item"><a class="page-link" href="#">التالي</a></li>
+                        </ul>
+                    </nav>
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------------------------- End Categories  --------------------------------------------- -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-------------------------------------------------     START NEWS  --------------------------------------------- -->
+
+
+
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-inner">
+                <div class="nl-text">
+                    <h2>ابقَ على اطلاع</h2>
+                    <p>اشترك وادخل عالم العناية الذكية بحيوانك – نصائح ، عروض ، ومنتجات جديدة كل أسبوع</p>
+                </div>
+                <div class="nl-form">
+                    <input type="email" placeholder="بريدك الإلكتروني">
+                    <button class="btn btn-new">اشترك الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-------------------------------------------------     END NEWS  --------------------------------------------- -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-------------------------------------------------     START FOOTER  --------------------------------------------- -->
+
+
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="img">
+                            <a href="" class="logo-icon">
+                                <img width="50px" src="images-petlily/logo.png" alt="logo Pet Lily">
+                            </a>
+                        </div>
+                        <span class="logo-text">PetLily</span>
+                    </div>
+                    <p>منصة متكاملة لرعاية حيوانك الأليف – نجمع المنتجات والمعرفة في تجربة واحدة.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-snapchat"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#">الرئيسية</a></li>
+                        <li><a href="#">المنتجات</a></li>
+                        <li><a href="#">المقالات</a></li>
+                        <li><a href="#">من نحن</a></li>
+                        <li><a href="#">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>الدعم</h4>
+                    <ul>
+                        <li><a href="#">سياسة الاسترجاع</a></li>
+                        <li><a href="#">الشحن والتوصيل</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <p><i class="fa fa-envelope"></i> hello@petlily.com</p>
+                    <p><i class="fa fa-phone"></i> 920-000-000</p>
+                    <p><i class="fa fa-map-marker-alt"></i>سوريا - حلب</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 PetLily – جميع الحقوق محفوظة</p>
+                <div class="payment-icons">
+                    <span>Visa</span><span>Mastercard</span><span>Apple Pay</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-------------------------------------------------     END FOOTER  --------------------------------------------- -->
+
+
+
+
+
+
+
+    <!-------------------------------------------------   START MODAL ------------------------------------ -->
+
+
+    <div class="modal fade" id="quick-product" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">تفاصيل المنتج</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img src="images-petlily/food-dog.jpeg" alt="food dog" class="img-fluid">
+                            <a href="produact.html" class="btn btn-shopping btn-primary">كافة التفصيل</a>
+                        </div>
+
+                        <div class="col">
+                            <h1 class="name-prod mt-3"> Lily's Kitchen</h1>
+
+                            <h1>Woofbrush</h1>
+                            <p class="product-desc"> هل تبحث عن طريقة لطيفة وفعّالة للعناية بأسنان كلبك دون عناء فرشاة
+                                الأسنان؟ Woofbrush من Lily's Kitchen هو الحل المثالي! مكافأة مضغ يومية مصممة بالتعاون مع
+                                أطباء البيطرة، تمنح كلبك تجربة تنظيف عميقة للأسنان وهو يستمتع بمضغها.</p>
+
+                            <div class="quick-reviwes">
+                                <span>تقييمات المستخدمين</span>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+
+                                <div class="price"><span>السعر 45$ </span>
+                                    <span>85$</span>
+                                </div>
+
+                                <div class="btns d-flex gap-3 btn-quat">
+                                    <div class="btn-group" role="group" aria-label="Basic example">
+                                        <button type="button" class="btn">+</button>
+                                        <button type="button" class="btn">1</button>
+                                        <button type="button" class="btn">-</button>
+                                    </div>
+                                    <div class="shop d-flex gap-1 add-btn add-btn-min">
+                                        <button class="btn" onclick="alert('تم إضافة المنتج لسلة بنجاح')">اضافة إلى
+                                            السلة</button>
+                                        <button class="btn">شراء الان</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <hr>
+
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook ms-5"></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-------------------------------------------------   END MODAL ------------------------------------ -->
+
+
+
+
+
+    <!-------------------------------------------------   START MINI CARD ------------------------------------ -->
+
+    <div class="offcanvas offcanvas-end" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
+        aria-labelledby="staticBackdropLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="staticBackdropLabel">سلة المشتريات</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div>
+                <div class="row row-mini-card">
+                    <div class="col mini-card">
+                        <img src="images-petlily/food-dog.jpeg" class="img-fluid w-25">
+                        <p>brush</p>
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                    </div>
+
+                    <div class="col mini-card">
+                        <img src="images-petlily/play-dog.jpeg" class="img-fluid w-25">
+                        <p>Bone 2</p>
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                    </div>
+
+                    <div class="col mini-card">
+                        <img src="images-petlily/acciss-cat.jpeg" class="img-fluid w-25">
+                        <p>Harness</p>
+
+                        <div class="btn-group btns-quantity-mini">
+                            <button type="button" class="btn">+</button>
+                            <button type="button" class="btn">1</button>
+                            <button type="button" class="btn">-</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="btn-shop-card">
+                    <p class="alert alert-danger p-3 text-center my-3">
+                        مجموع المنتجات $250
+                    </p>
+
+                    <div class="d-flex justify-content-center align-items-center d-grid gap-3">
+                        <a class="btn btn-card w-100" href="card.html">اذهب إلى السلة</a>
+                        <a class="btn btn-view-card w-100" href="checkout.html">إتمام الطلب</a>
+
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-------------------------------------------------   END MINI CARDL ------------------------------------ -->
+
+
+
+
+
+
+    <!-------------------------------------------------   START MINI LOGIN ------------------------------------ -->
+
+
+
+    <div class="modal fade" id="exampleModalToggle" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+                    <ul class="nav nav-tabs">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" data-bs-toggle="tab" href="#log-in">تسجيل
+                                الدخول</a>
+                        </li>
+
+                        <li class=" nav-item">
+                            <a class="nav-link" data-bs-toggle="tab" href="#log-up">إنشاء حساب جديد</a>
+                        </li>
+                    </ul>
+
+
+                    <div class="tab-content">
+
+                        <div class="tab-pane fade mt-5 show active" id="log-in">
+                            <div class="row">
+
+                                <div class="col">
+                                    <form action="" class="d-flex flex-column">
+                                        <div class="mb-3">
+                                            <label for="exampleFormControlInput1" class="form-label">
+                                                البريد الإلكتروني
+                                            </label>
+                                            <input type="email" class="form-control" id="exampleFormControlInput1"
+                                                placeholder="name@example.com">
+                                        </div>
+
+                                        <label for="inputPassword5" class="form-label">كلمة المرور</label>
+                                        <input type="password" id="inputPassword5" class="form-control"
+                                            aria-describedby="passwordHelpBlock" placeholder="********">
+                                        <span class="span-form">نسيت كلمة المرور؟</span>
+
+                                        <button class="btn btn-login">تسجيل الدخول </button>
+
+                                        <div class="hr-wrapper">
+                                            <hr class="hr-fppter">
+                                            <span>أو</span>
+                                        </div>
+
+                                        <div
+                                            class="social-login d-flex justify-content-center align-items-center gap-4 my-3">
+
+                                            <button
+                                                class="btn border border-secondary d-flex justify-content-center align-items-center gap-2">
+                                                <img src="images-petlily/search.png" alt="" width="25px">
+                                                Google
+                                            </button>
+
+                                            <button
+                                                class="btn border border-secondary d-flex justify-content-center align-items-center gap-1 p-3">
+                                                <img src="images-petlily/facebook.png" alt="" width="25px">
+                                                Facebook
+                                            </button>
+                                        </div>
+
+                                        <span class="qus-acc text-center py-3 rounded">
+                                            هل لديك حساب؟
+                                            <a href="">سجل الدخول</a>
+                                        </span>
+
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                        <div class="tab-pane fade mt-5" id="log-up">
+                            <div class="row">
+
+                                <div class="col">
+                                    <form action="" class="d-flex flex-column">
+
+                                        <div class="mb-3">
+                                            <label for="exampleFormControlInput1" class="form-label">
+                                                الاسم الكامل
+                                            </label>
+                                            <input type="text" class="form-control" id="أدخل اسمك بالكامل"
+                                                placeholder="name@example.com">
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label for="exampleFormControlInput1" class="form-label">
+                                                البريد الإلكتروني
+                                            </label>
+                                            <input type="email" class="form-control" id="exampleFormControlInput1"
+                                                placeholder="name@example.com">
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label for="exampleFormControlInput1" class="form-label">
+                                                رقم الهاتف
+                                            </label>
+                                            <input type="number" class="form-control" id="+963 985xxxxxx"
+                                                placeholder="+963 985xxxxxx">
+                                        </div>
+
+                                        <div class="row g-3">
+                                            <div class="col">
+                                                <label for="exampleFormControlInput1" class="form-label">
+                                                    كلمة المرور
+                                                </label>
+                                                <input type="password" class="form-control" placeholder="********"
+                                                    aria-label="password">
+                                            </div>
+
+                                            <div class="col">
+                                                <label for="exampleFormControlInput1" class="form-label">
+                                                    تأكيد كلمة المرور
+                                                </label>
+                                                <input type="password" class="form-control" placeholder="********"
+                                                    aria-label="password">
+                                            </div>
+                                        </div>
+
+                                        <div class="form-check my-4">
+                                            <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                            <label class="form-check-label" for="checkDefault">
+                                                أوافق على
+                                                <span>الشروط والأحكام</span>
+                                            </label>
+                                        </div>
+
+                                        <button class="btn btn-login">إنشاء حساب</button>
+
+                                        <div class="hr-wrapper">
+                                            <hr class="hr-fppter">
+                                            <span>أو سجل عبر</span>
+                                        </div>
+
+                                        <div
+                                            class="social-login d-flex justify-content-center align-items-center gap-4 my-3">
+
+                                            <button
+                                                class="btn border border-secondary d-flex justify-content-center align-items-center gap-2">
+                                                <img src="images-petlily/search.png" alt="" width="25px">
+                                                Google
+                                            </button>
+
+                                            <button
+                                                class="btn border border-secondary d-flex justify-content-center align-items-center gap-2">
+                                                <img src="images-petlily/facebook.png" alt="" width="25px">
+                                                Facebook
+                                            </button>
+                                        </div>
+
+                                        <span class="qus-acc text-center py-3 rounded">
+                                            لديك حساب بالفعل
+                                            <a href="">سجل الدخول</a>
+                                        </span>
+
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-------------------------------------------------   END MINI LOGIN ------------------------------------ -->
+
+
+
+
+
+
+    <!-------------------------------------------------   START MINI FOV ------------------------------------ -->
+
+
+
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasRightLabel">المنتجات المفضلة لديك</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div>
+                <div class="row row-mini-card d-flex flex-column">
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images-petlily/food-dog.jpeg" class="img-fluid w-25">
+                        <p>brush</p>
+                        <div class="btns-quantity-mini">
+                            <button type="button" class="btn">
+                                <i class="fa-solid fa-trash-can  text-danger"></i>
+                            </button>
+
+                            <button type="button" class="btn">
+                                <i class="fa-solid fa-cart-shopping text-success"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images-petlily/play-dog.jpeg" class="img-fluid w-25">
+                        <p>Bone 2</p>
+                        <div class="btns-quantity-mini">
+                            <button type="button" class="btn">
+                                <i class="fa-solid fa-trash-can  text-danger"></i>
+                            </button>
+
+                            <button type="button" class="btn">
+                                <i class="fa-solid fa-cart-shopping text-success"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col mini-card d-flex justify-content-between align-items-center">
+                        <img src="images-petlily/acciss-cat.jpeg" class="img-fluid w-25">
+                        <p>Harness</p>
+                        <div class="btns-quantity-mini">
+                            <button type="button" class="btn">
+                                <i class="fa-solid fa-trash-can  text-danger"></i>
+                            </button>
+
+                            <button type="button" class="btn">
+                                <i class="fa-solid fa-cart-shopping text-success"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="btn-shop-card">
+
+                    <div class="d-flex justify-content-center align-items-center d-grid gap-3 flex-column mt-3">
+                        <button class="btn btn-card w-100" onclick="alert('تم إضافة المنتج لسلة بنجاح')">إضافة الكل
+                            للسلة</button>
+                        <button class="btn btn-view-card w-100">عرض كل المفضلة</button>
+
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-------------------------------------------------   END MINI FOV ------------------------------------ -->
+
+
+
+
+
+
+    <!-------------------------------------------------   START OFFCANVAS MOBILE ------------------------------------ -->
+
+
+
+    <div class="offcanvas offcanvas-end petlily-offcanvas" data-bs-backdrop="true" tabindex="-1"
+        id="mobileMenuOffcanvas">
+
+        <!-- رأس الـ offcanvas: لوغو + زر إغلاق -->
+        <div class="offcanvas-header-custom d-flex justify-content-between align-items-center">
+            <div class="offcanvas-logo">
+                <img src="images-petlily/logo.png" alt="PetLily">
+            </div>
+            <button class="offcanvas-close" data-bs-dismiss="offcanvas">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- حقل البحث — أول عنصر -->
+        <div class="offcanvas-search">
+            <div class="offcanvas-search-wrapper">
+                <input type="text" class="offcanvas-search-input" placeholder="البحث عن منتجات...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+
+
+        <!-- روابط التنقل -->
+        <ul class="offcanvas-nav-list">
+            <li>
+                <a href="index.html">
+                    <span>الصفحة الرئيسية</span>
+                </a>
+            </li>
+            <li>
+                <a href="index.html#tips">
+                    <span>نصائح</span>
+                </a>
+            </li>
+            <li>
+                <a href="index.html#most-requested">
+                    <span>الأكثر طلباً</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" data-bs-dismiss="offcanvas">
+                    <span>كلاب</span>
+                </a>
+            </li>
+            <li>
+                <a href="categories.html">
+                    <span>قطط</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" data-bs-dismiss="offcanvas">
+                    <span>أسماك</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" data-bs-dismiss="offcanvas">
+                    <span>عصافير</span>
+                </a>
+            </li>
+        </ul>
+
+    </div>
+
+
+
+
+    <!-------------------------------------------------   END OFFCANVAS MOBILE ------------------------------------ -->
+
+
+    
+
+
+
+
+<!-------------------------------------------------   START OFFCANVAS FILTER ------------------------------------ -->
+
+
+
+
+    <div class="offcanvas offcanvas-end filter-offcanvas" tabindex="-1" id="offcanvasFilter"
+        aria-labelledby="offcanvasFilterLabel">
+
+        <!-- الهيدر -->
+        <div class="offcanvas-header filter-offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasFilterLabel">
+                <i class="fa-solid fa-sliders ms-2"></i>
+                تصفية النتائج
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close">
+            </button>
+        </div>
+
+        <!-- الجسم -->
+        <div class="offcanvas-body filter-offcanvas-body">
+
+            <!-- البحث -->
+            <div class="serch-rating mb-3">
+                <input type="search" placeholder="ابحث عن منتجك المفضل">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <!-- التصنيفات -->
+            <div class="check-rating mb-4">
+                <div class="title-class">
+                    <i class="fa-brands fa-microsoft"></i>
+                    <h3>التصنيفات</h3>
+                </div>
+
+                <input type="checkbox" class="btn-check" id="mob-filter-all" autocomplete="off" checked>
+                <label class="btn btn-style" for="mob-filter-all">الكل</label>
+
+                <input type="checkbox" class="btn-check" id="mob-filter-games" autocomplete="off">
+                <label class="btn btn-style" for="mob-filter-games">ألعاب تفاعلية</label>
+
+                <input type="checkbox" class="btn-check" id="mob-filter-food" autocomplete="off">
+                <label class="btn btn-style" for="mob-filter-food">طعام ومكافأة</label>
+
+                <input type="checkbox" class="btn-check" id="mob-filter-health" autocomplete="off">
+                <label class="btn btn-style" for="mob-filter-health">الصحة والنظافة</label>
+
+                <input type="checkbox" class="btn-check" id="mob-filter-furniture" autocomplete="off">
+                <label class="btn btn-style" for="mob-filter-furniture">أثاث القطط</label>
+
+                <input type="checkbox" class="btn-check" id="mob-filter-sand" autocomplete="off">
+                <label class="btn btn-style" for="mob-filter-sand">الرمل ومستلزماته</label>
+            </div>
+
+            <!-- نطاق السعر -->
+            <div class="money-rating mb-4">
+                <div class="title-class">
+                    <i class="fa-solid fa-money-bills"></i>
+                    <h3>نطاق السعر</h3>
+                </div>
+
+                <input type="range" class="form-range" min="0" max="100" value="10" id="mob-range"
+                    oninput="mobRangeValue.value=this.value">
+
+                <div class="card-range row row-cols-2 d-flex justify-content-center align-items-center mt-2">
+                    <div class="card col">
+                        <p>من</p>
+                        <div class="card-text">
+                            <output id="mobRangeValue">10</output> ل.س
+                        </div>
+                    </div>
+                    <div class="card col">
+                        <p>إلى</p>
+                        <div class="card-text">
+                            <output>100</output> ل.س
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- التقييم -->
+            <div class="assesss-rating mb-4">
+                <div class="title-class">
+                    <i class="fa-regular fa-star"></i>
+                    <h3>التقييم</h3>
+                </div>
+
+                <div class="form-check mt-3">
+                    <input class="form-check-input" type="checkbox" value="" id="mob-check4star">
+                    <label class="form-check-label" for="mob-check4star">
+                        <span class="stars-5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </span>
+                        <p>4 أو أكثر</p>
+                    </label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="mob-check3star" checked>
+                    <label class="form-check-label" for="mob-check3star">
+                        <span class="stars-5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </span>
+                        <p>3 أو أكثر</p>
+                    </label>
+                </div>
+            </div>
+
+            <!-- زر مسح الفلاتر -->
+            <div class="btnDelete-rating mb-3">
+                <button class="btn">
+                    <i class="fa-solid fa-arrow-rotate-left"></i>
+                    مسح كافة التصنيفات
+                </button>
+            </div>
+
+            <!-- زر تطبيق (للإغلاق) -->
+            <button class="btn filter-apply-btn w-100" data-bs-dismiss="offcanvas">
+                <i class="fa-solid fa-check ms-2"></i>
+                عرض النتائج
+            </button>
+
+        </div>
+    </div>
+
+
+
+    <!-------------------------------------------------   END OFFCANVAS FILTER ------------------------------------ -->
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
